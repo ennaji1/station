@@ -1,0 +1,7 @@
+{
+  "source": "projection analytique, PAS Gazebo",
+  "base_rows": 198028,
+  "corrections_rows": 9936,
+  "poids_corrections": 6,
+  "collecte_corrections": "DAgger : etats visites ; melange 50% professeur si ecart chemin >8cm"
+}

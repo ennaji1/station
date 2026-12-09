@@ -1,0 +1,12 @@
+{
+  "bord_avant_depuis_essieu_m": 0.49,
+  "bord_arriere_depuis_essieu_m": -0.10999999999999999,
+  "centre_chassis_depuis_essieu_m": 0.19,
+  "distance_essieu_plan_marqueur_cible_m": 0.48981772727337347,
+  "marge_frontale_cible_si_obstacle_plan_marqueur_m": -0.00018227272662652005,
+  "rayon_coin_avant_m": 0.5292447448959696,
+  "recul_cible_necessaire_pour_rotation_si_obstacle_plan_m": 0.03942701762259615,
+  "angle_encombrement_maximal_deg": 22.203478532057396,
+  "hypothese": "Projection horizontale rectangulaire. Le plan du marqueur est une reference, pas une geometrie obstacle mesuree.",
+  "entrainement": "Poids existants inchanges ; aucune prise en compte de cet encombrement dans leurs resultats precedents."
+}

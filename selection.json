@@ -1,0 +1,22 @@
+{
+  "modele": "modeles/alignement_long_v2/modele.npz",
+  "sha256": "d5491eb11d753dc5a4199c3ee8e4aa98aef6d31fbb0a857b3d955c4c807d7a31",
+  "statut": "candidat pour essai reel ; apprentissage avec segment final droit allonge",
+  "entrees": "4 coins rectifies et dix mesures v,omega encodeurs",
+  "test_numerique": {
+    "seed": 7917,
+    "episodes": 200,
+    "success": 100,
+    "admissible": 97,
+    "success_admissible": 92
+  },
+  "alignement_comparaison": {
+    "source": "Pose numerique uniquement pour evaluation ; pas une entree reseau",
+    "episodes_entree_zone_50cm": 58,
+    "angle_median_deg": 3.359854335593278,
+    "angle_moyen_deg": 4.789064857273227,
+    "decalage_lateral_median_cm": 2.8531233252032635,
+    "arrivees_admissibles": 57,
+    "departs_admissibles": 60
+  }
+}

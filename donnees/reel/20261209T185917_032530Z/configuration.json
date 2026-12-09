@@ -1,0 +1,17 @@
+{
+  "arguments": {
+    "execute": true,
+    "depart_manuel": true,
+    "modele": "modeles/alignement_long_v2/modele.npz",
+    "duree": 30.0,
+    "vitesse": 0.15,
+    "camera": "/dev/v4l/by-id/usb-046d_HD_Pro_Webcam_C920-video-index0",
+    "port": "/dev/ttyACM0"
+  },
+  "modele": "/home/soufiane/Projects/ArUco_Docking/Apprentissage_Bezier_Camera_Actualisee_20261209/modeles/alignement_long_v2/modele.npz",
+  "sha256": "d5491eb11d753dc5a4199c3ee8e4aa98aef6d31fbb0a857b3d955c4c807d7a31",
+  "input": "coins et vitesses encodeurs mesurees, aucun PnP",
+  "commande_hz": 20,
+  "inference_hz": 5,
+  "conversion_serie": "v_wire=v_modele, omega_wire=-omega_modele"
+}

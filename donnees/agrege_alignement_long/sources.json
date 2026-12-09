@@ -1,0 +1,9 @@
+{
+  "source": "Projection et dynamique numeriques ; pas Gazebo",
+  "lignes_base": 196256,
+  "lignes_corrections": 7285,
+  "poids_corrections": 6,
+  "professeur_sha256": "0b8ac13a18850b780cbcbfe0e80d8b620dee916f7b2836a67b260006531d2007",
+  "episodes_50cm": 408,
+  "episodes_total": 600
+}

@@ -1,0 +1,49 @@
+{
+  "synchronisation": "pas physique de .2 s puis attente image fraiche",
+  "source": "Images rendues Gazebo, ArUco23 SUBPIX, encodeurs = joints mesures",
+  "arguments": {
+    "professeur": false,
+    "synchrone": true,
+    "modele": "modeles/terminal/modele.npz",
+    "episodes": 2,
+    "seed": 2917,
+    "sortie": "gazebo_terminal"
+  },
+  "K_native": [
+    [
+      939.5149574360745,
+      0.0,
+      662.5682626716413
+    ],
+    [
+      0.0,
+      939.5149574360745,
+      350.02462928995067
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "K_apres_rectification": [
+    [
+      939.5149574360745,
+      0.0,
+      662.5682626716413
+    ],
+    [
+      0.0,
+      941.3941884358467,
+      350.02462928995067
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "remappage": "undistortPoints(coins,K_native,None,P=K_sim)",
+  "entrees_reseau": "coins rectifies + dix mesures encodeurs ; aucune pose monde",
+  "scene_sha256": "6a3a6dc71e60b2a5fe5cbcb527ec825639b6633a61a1545d9f39b268920dfaf2"
+}

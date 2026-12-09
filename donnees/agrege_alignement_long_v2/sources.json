@@ -1,0 +1,7 @@
+{
+  "source": "Projection numerique, pas Gazebo",
+  "base": 239966,
+  "corrections_v2": 8839,
+  "poids_v2": 8,
+  "professeur": "Bezier avec segment final droit prefere 50 cm"
+}

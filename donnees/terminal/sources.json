@@ -1,0 +1,12 @@
+{
+  "source": "Simulation analytique + labels IBVS calcules sur images reelles ; pas des trajectoires Gazebo",
+  "v_min": 0.012,
+  "omega_min": 0.03,
+  "seuil_image_px": 8,
+  "activation_px": 60,
+  "observations_reelles": 41,
+  "poids_reel": 30,
+  "essais_reels": [
+    "/home/soufiane/Projects/ArUco_Docking/Apprentissage_Bezier_Camera_Actualisee_20261209/donnees/reel/20261209T180105_212377Z"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "source": "Pose numerique uniquement pour evaluation ; pas une entree reseau",
+  "episodes_entree_zone_50cm": 58,
+  "angle_median_deg": 3.359854335593278,
+  "angle_moyen_deg": 4.789064857273227,
+  "decalage_lateral_median_cm": 2.8531233252032635,
+  "arrivees_admissibles": 57,
+  "departs_admissibles": 60
+}

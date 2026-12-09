@@ -1,0 +1,6 @@
+{
+  "statut": "essai interrompu volontairement",
+  "raison": "Liberer le CPU pendant le test reel de utilisateur",
+  "serveur_gazebo": "suspendu, PID conteneur 4246 ; domaine ROS 87",
+  "conclusion": "Premier essai termine : TIMEOUT, RMS final 47.71 px. Deuxieme essai interrompu volontairement, non comptable comme reussite ou echec."
+}
