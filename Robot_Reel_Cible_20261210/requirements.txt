@@ -1,4 +1,7 @@
-numpy==1.26.4
-scipy==1.13.1
-opencv-contrib-python==4.10.0.84
+numpy==1.26.4; python_version < "3.13"
+scipy==1.13.1; python_version < "3.13"
+opencv-contrib-python==4.10.0.84; python_version < "3.13"
+numpy==2.5.5; python_version >= "3.13"
+scipy==1.18.1; python_version >= "3.13"
+opencv-contrib-python==5.1.0.95; python_version >= "3.13"
 pyserial==3.5

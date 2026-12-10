@@ -4,9 +4,9 @@ Ce dossier est autonome : aucun ROS, Docker, Gazebo, PyTorch ni ancien dossier d
 
 Le candidat atteint 211/216 departs admissibles en simulation numerique sur trois jeux. Le jeu Gazebo de reference donne 2/6 arrivees, deux pertes du marqueur et deux arrets pour images anciennes. Le modele reste un candidat de comparaison. Les regressions moteur directes/inverses sont identifiees sur les anciens journaux reels ; leur compensation n'a pas encore ete validee par comparaison physique.
 
-## Installation sur Ubuntu 22.04 ou 24.04
+## Installation sur Ubuntu
 
-Python 3.10 a 3.12. Sur l'autre PC :
+Python 3.10 a 3.14. L'installation est verifiee dans des environnements neufs sous Python 3.10 et 3.14. Les dependances sont choisies selon la version de Python ; aucun changement de version du systeme n'est necessaire. Sur l'autre PC :
 
 ```bash
 sudo apt update
@@ -17,6 +17,15 @@ bash installer.sh
 ```
 
 Si le depot est deja clone, faire `git pull` depuis ce depot puis entrer dans `Robot_Reel_Cible_20261210`. L'installation cree `.venv` et verifie les fichiers et les poids sans ouvrir les peripheriques. Elle ne lance pas les moteurs.
+
+Si une ancienne version de l'installateur affiche `Utiliser Python 3.10, 3.11 ou 3.12`, recuperer la correction puis relancer :
+
+```bash
+cd ~/station_test
+git pull --ff-only
+cd Robot_Reel_Cible_20261210
+bash installer.sh
+```
 
 ## Camera et Arduino
 
