@@ -1,0 +1,65 @@
+{
+  "type": "Regressions ARX ridge distinctes : dynamique directe et inverse contextuel",
+  "mesures": 530,
+  "blocs": {
+    "train": 314,
+    "validation": 100,
+    "test": 101
+  },
+  "direct": {
+    "ridge_alpha": 0.001,
+    "rmse_validation_par_roue": [
+      0.00909977841411771,
+      0.008440565002376475
+    ],
+    "rmse_test_par_roue": [
+      0.00832497823731653,
+      0.012226738743857045
+    ]
+  },
+  "inverse": {
+    "ridge_alpha": 10.0,
+    "rmse_validation_par_roue": [
+      0.0118828629713683,
+      0.01007800804179265
+    ],
+    "rmse_test_par_roue": [
+      0.015405959940023169,
+      0.015128787161020424
+    ]
+  },
+  "baseline_persistance_rmse_roues_test": [
+    0.01670510401647151,
+    0.01912750702926338
+  ],
+  "baseline_consigne_egale_mesure_rmse_roues_test": [
+    0.01639621707489048,
+    0.018793063910142245
+  ],
+  "commandes_intervalle_min": [
+    -0.035885437919398785,
+    -0.01287128
+  ],
+  "commandes_intervalle_max": [
+    0.196993272999515,
+    0.1937499399432838
+  ],
+  "sources": [
+    {
+      "session": "20261210T104815_668012Z",
+      "serie_sha256": "fdcf483c7a1a3e46756e6520f849d6d8f8554b461d5e47083f5276474cc79e19",
+      "mesures_sha256": "a07ff80b144d5a746112970d998cccc29c22c6344350bd76b9e3ac5251210af5"
+    }
+  ],
+  "refus": {
+    "hors_commande_modele": 785,
+    "commande_non_alignee": 29,
+    "trou_mesures": 2,
+    "commande_nulle": 99
+  },
+  "alignement": "M serie reellement ecrits, moyenne ponderee sur intervalle ENC du firmware ; horloge reception PC, delai USB residuel non identifie",
+  "conventions": "M(v,w_wire) : roue G=v-L*w_wire/2, D=v+L*w_wire/2 ; omega_modele=-w_wire",
+  "validation": "Blocs chronologiques avec purge 1 s ; meme session, pas essai physique independant",
+  "inverse_statut": "Non active : prediction hors ligne ne prouve pas une amelioration physique de la commande compensee",
+  "limite": "Interventions manuelles non annotees dans les anciens essais ; filtres ne prouvent pas leur absence"
+}

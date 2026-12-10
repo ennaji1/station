@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+donnees/reel/
+donnees/cibles_reelles/
+donnees/diagnostic_camera/

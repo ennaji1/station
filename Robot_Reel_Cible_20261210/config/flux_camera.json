@@ -1,0 +1,5 @@
+{
+  "reel": {"largeur": 1280, "hauteur": 720, "fps": 15},
+  "gazebo": {"largeur": 960, "hauteur": 540},
+  "coordonnees_modele": "K_sim et resolution canonique conserves ; conversion des coins depuis la resolution native"
+}

@@ -1,0 +1,52 @@
+{
+  "candidat_reference": "modeles/camera_centre_v2/modele.npz",
+  "sha256": "13700ca66a82d43f80f37b844455c60b8bb7ae279a625c9a03f6a68d18c7394d",
+  "nouvelle_cible": "donnees/cible_reelle.json",
+  "configuration_sha256": "8bb0b225be4f722a5ecb75da609f51f2b5463e72e1fb9339ed354458c4eddd6f",
+  "promotion_robot": false,
+  "numerique": [
+    {
+      "jeu": "comparaison_v2",
+      "seed": 2917,
+      "admissibles": 54,
+      "arrivees_admissibles": 51,
+      "total": 120,
+      "arrivees_total": 64
+    },
+    {
+      "jeu": "independant_v2",
+      "seed": 7917,
+      "admissibles": 84,
+      "arrivees_admissibles": 82,
+      "total": 200,
+      "arrivees_total": 108
+    },
+    {
+      "jeu": "comparaison_candidats_v2",
+      "seed": 8917,
+      "admissibles": 78,
+      "arrivees_admissibles": 78,
+      "total": 200,
+      "arrivees_total": 121
+    }
+  ],
+  "admissibles_cumules": 216,
+  "arrivees_admissibles_cumulees": 211,
+  "gazebo": {
+    "episodes": 6,
+    "arrivees": 2,
+    "raisons": [
+      "CIBLE",
+      "CIBLE",
+      "IMAGE_ANCIENNE",
+      "MARQUEUR_PERDU",
+      "IMAGE_ANCIENNE",
+      "MARQUEUR_PERDU"
+    ]
+  },
+  "reste_a_resoudre": [
+    "Pertes du marqueur par la politique sur certains departs admissibles",
+    "Retard variable des images Gazebo en mouvement"
+  ],
+  "compensation_moteur": "Modele direct et inverse identifies hors ligne ; option inactive par defaut, comparaison physique non realisee"
+}

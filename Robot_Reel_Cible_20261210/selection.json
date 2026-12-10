@@ -1,0 +1,8 @@
+{
+  "modele": "modeles/camera_centre_v2/modele.npz",
+  "statut": "Candidat pour comparaison sur un autre PC ; validation complete non atteinte",
+  "compensation_moteur_par_defaut": false,
+  "source": "Apprentissage_Cible_Reelle_20261210",
+  "numerique_admissible": "211/216 sur trois jeux",
+  "gazebo_reference": "2/6 : 2 pertes marqueur, 2 images anciennes"
+}

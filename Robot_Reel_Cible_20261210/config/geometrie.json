@@ -1,0 +1,137 @@
+{
+  "entraxe_m": 0.4,
+  "longueur_chassis_m": 0.6,
+  "largeur_chassis_m": 0.4,
+  "rayon_roue_m": 0.11,
+  "camera_devant_essieu_m": 0.23,
+  "hauteur_camera_m": 0.275,
+  "hauteur_centre_marqueur_m": 0.314,
+  "marqueur_cote_m": 0.1,
+  "aruco_id": 23,
+  "aruco_dictionnaire": "DICT_4X4_100",
+  "roue_folle": "avant",
+  "roue_folle_x_m": 0.26,
+  "marche_arriere_autorisee": false,
+  "v_max_m_s": 0.15,
+  "omega_max_rad_s": 0.25,
+  "deceleration_m_s2": 0.1,
+  "periode_controle_s": 0.2,
+  "resolution_simulation": [
+    1280,
+    720
+  ],
+  "camera_hz": 15,
+  "historique_mesures": 10,
+  "encodeur_comptes_tour_g": 531,
+  "encodeur_comptes_tour_d": 594,
+  "masse_simulation_kg": 12,
+  "couple_roue_simulation_nm": 12,
+  "source_mesures": "Utilisateur, 8 decembre 2026 ; rayon et comptes encodeurs conserves des essais precedents",
+  "hypotheses_construction": "Camera x=0.23 y=0 ; chassis [-0.10,+0.50] ; masse, inertie et hauteur camera ajustee conservees.",
+  "centre_masse_simulation_xyz_m": [
+    0.1,
+    0,
+    0.18
+  ],
+  "acceleration_roue_m_s2": 0.3,
+  "orientation_chassis_connue": true,
+  "statut_orientation": "Pose capturee choisie par utilisateur ; chassis suppose perpendiculaire pour construire la scene virtuelle",
+  "K_reel": [
+    [
+      1409.2724361541118,
+      0.0,
+      993.852394007462
+    ],
+    [
+      0.0,
+      1412.0912826537701,
+      525.0369439349261
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_reel": [
+    0.02583253301688609,
+    -0.17809053234885996,
+    -0.00021517036542624624,
+    -0.0014548334730139258,
+    0.11311990598133188
+  ],
+  "K_sim": [
+    [
+      939.5149574360745,
+      0.0,
+      662.5682626716413
+    ],
+    [
+      0.0,
+      941.3941884358467,
+      350.02462928995067
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "taille_image_reelle": [
+    1920,
+    1080
+  ],
+  "montage_camera_rpy_rad": [
+    0.06143033075195572,
+    -0.049546162543077685,
+    0.04261498733909034
+  ],
+  "pose_cible_essieu_xy_yaw": [
+    0.6744275871181391,
+    0.019674281764468754,
+    3.141592653589793
+  ],
+  "camera_cible_position_monde": [
+    0.4444275871181391,
+    0.019674281764468754,
+    0.275
+  ],
+  "marqueur_xyz": [
+    0.002,
+    0,
+    0.314
+  ],
+  "cible_pixels_rectifies": [
+    [
+      547.7983635550561,
+      217.87271702621433
+    ],
+    [
+      757.94837654928,
+      202.19230449067396
+    ],
+    [
+      772.5623390106532,
+      413.0305903903887
+    ],
+    [
+      557.186889984161,
+      425.9188481724235
+    ]
+  ],
+  "erreur_ajustement_capture_reelle_rms_px": null,
+  "erreur_ajustement_rectifiee_sim_rms_px": 1.0819336215970052,
+  "schema_camera": "Gazebo pinhole rectifie K_sim ; reel : undistortPoints(K_reel,dist_reel,P=K_sim)",
+  "historique": "dix couples vitesses encodeurs mesurees toutes les 0.2 s ; aucune commande precedente dans X",
+  "objectif": "Nouvelle cible reelle du 10 decembre, ajustement optique hors ligne",
+  "source_nouvelle_cible": "/home/soufiane/Projects/ArUco_Docking/Apprentissage_Camera_Centree_20261210/donnees/cibles_reelles/20261210T105520_114337Z/cible.json",
+  "zone_depart_essieu_m": {
+    "x_min": 0.75,
+    "x_max": 3.0,
+    "y_min": -1.5,
+    "y_max": 1.5
+  },
+  "centre_chassis_x_m": 0.2,
+  "camera_bord_avant_m": 0.27,
+  "tolerance_encombrement_m": 0.001
+}

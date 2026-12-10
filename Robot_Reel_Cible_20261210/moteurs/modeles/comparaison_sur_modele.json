@@ -1,0 +1,14 @@
+{
+  "source": "Contrefactuel sur regression directe identifiee ; pas nouvelles mesures encodeurs",
+  "exemples": 91,
+  "compensation_active_dans_domaine": 90,
+  "rmse_avant_roues": [
+    0.008670303879293871,
+    0.007815304712985326
+  ],
+  "rmse_apres_roues": [
+    0.003424538650762419,
+    0.002045827593388174
+  ],
+  "interpretation": "Reponse predite par le meme modele direct ; ne valide pas l efficacite physique de l inverse"
+}

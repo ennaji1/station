@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-10",
+  "source": "Reponses explicites de l'utilisateur",
+  "montage_deplace_depuis_anciennes_observations": true,
+  "seule_inclinaison_modifiee": true,
+  "camera_centree_lateralement": true,
+  "camera_devant_essieu_m": 0.23,
+  "hauteur_camera_m": 0.275,
+  "consequence": "Nouvelle cible utilisee pour ajuster les extrinseques effectives. Anciennes vues exclues des nouvelles etiquettes visuelles ; journaux moteurs utilisables independamment."
+}
